@@ -1,7 +1,7 @@
 import type { OptionsSvelteSitemap } from "svelte-sitemap"
 
 const config: OptionsSvelteSitemap = {
-  domain: "https://htmltoolkit.github.io",
+  domain: "https://rukamari.github.io",
   changeFreq: "weekly",
   resetTime: true,
   trailingSlashes: false,

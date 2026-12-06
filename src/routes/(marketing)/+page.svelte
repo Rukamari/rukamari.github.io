@@ -80,7 +80,7 @@
           <button class="btn btn-primary px-6">Browse the tools</button>
         </a>
         <a
-          href="https://github.com/HTMLToolkit"
+          href="https://github.com/Rukamari"
           target="_blank"
           rel="noreferrer"
         >
@@ -102,7 +102,7 @@
       <div class="mockup-browser border-0">
         <div class="mockup-browser-toolbar">
           <div class="input" style="background:#eee;">
-            htmltoolkit.github.io/beta/HTMLPlayer
+            rukamari.github.io/beta/HTMLPlayer
           </div>
         </div>
         <img
@@ -234,7 +234,7 @@
     idea for something new? Contributions and issues are always welcome.
   </p>
   <div class="mt-8 flex flex-wrap gap-4 justify-center">
-    <a href="https://github.com/HTMLToolkit" target="_blank" rel="noreferrer">
+    <a href="https://github.com/Rukamari" target="_blank" rel="noreferrer">
       <button class="btn btn-primary px-6">Star the org on GitHub</button>
     </a>
     <a href="/about">

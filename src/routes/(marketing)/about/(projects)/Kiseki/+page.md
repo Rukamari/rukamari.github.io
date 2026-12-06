@@ -1,11 +1,11 @@
 ---
-title: HTMLTrack
-slug: HTMLTrack
+title: Kiseki
+slug: Kiseki
 tagline: Package tracking with live status and maps
 summary: Track parcels in the browser with live status, delivery windows, a map, and full scan history.
-repo: https://github.com/HTMLToolkit/HTMLTrack
-live: https://htmltoolkit.github.io/HTMLTrack/
-beta: https://htmltoolkit.github.io/beta/HTMLTrack/
+repo: https://github.com/Rukamari/Kiseki
+live: https://rukamari.github.io/Kiseki/
+beta: https://rukamari.github.io/beta/Kiseki/
 tech:
   - React
   - TypeScript
@@ -16,7 +16,7 @@ kind: tool
 icon: package
 ---
 
-HTMLTrack tracks parcels in one place and shows live status, delivery windows, and a map of each destination.
+Kiseki tracks parcels in one place and shows live status, delivery windows, and a map of each destination.
 
 ## Features
 

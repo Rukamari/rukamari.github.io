@@ -3,8 +3,8 @@ title: Prism
 slug: Prism
 tagline: A gradient viewer and creator
 summary: View and build CSS gradients with a live preview and adjustable color stops.
-repo: https://github.com/HTMLToolkit/Prism
-live: https://htmltoolkit.github.io/Prism/
+repo: https://github.com/Rukamari/Prism
+live: https://rukamari.github.io/Prism/
 tech:
   - JavaScript
   - CSS

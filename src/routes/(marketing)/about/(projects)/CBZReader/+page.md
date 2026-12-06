@@ -3,8 +3,8 @@ title: CBZReader
 slug: CBZReader
 tagline: Read CBZ and ZIP comics in the browser
 summary: Open CBZ or ZIP comic archives in the browser and scroll through them without installing anything.
-repo: https://github.com/HTMLToolkit/CBZReader
-live: https://htmltoolkit.github.io/CBZReader/
+repo: https://github.com/Rukamari/CBZReader
+live: https://rukamari.github.io/CBZReader/
 tech:
   - JavaScript
   - JSZip

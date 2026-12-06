@@ -1,11 +1,11 @@
 ---
-title: HTMLEditor
-slug: HTMLEditor
+title: Tilora
+slug: Tilora
 tagline: A drag-and-drop HTML editor
 summary: Build and prototype page layouts in the browser with drag and drop, live preview, and code editing.
-repo: https://github.com/HTMLToolkit/HTMLEditor
-live: https://htmltoolkit.github.io/HTMLEditor/
-beta: https://htmltoolkit.github.io/beta/HTMLEditor/
+repo: https://github.com/Rukamari/Tilora
+live: https://rukamari.github.io/Tilora/
+beta: https://rukamari.github.io/beta/Tilora/
 tech:
   - HTML
   - JavaScript
@@ -16,7 +16,7 @@ kind: tool
 icon: editor
 ---
 
-HTMLEditor is a drag-and-drop editor for building and prototyping page layouts in the browser.
+Tilora is a drag-and-drop editor for building and prototyping page layouts in the browser.
 
 ## Features
 

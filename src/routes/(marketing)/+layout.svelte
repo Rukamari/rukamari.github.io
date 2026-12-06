@@ -17,7 +17,7 @@
   <div class="flex-none">
     <ul class="menu menu-horizontal px-1 hidden sm:flex font-bold text-lg">
       <li class="md:mx-4">
-        <a href="https://github.com/HTMLToolkit" class="border border-primary"
+        <a href="https://github.com/Rukamari" class="border border-primary"
           ><Star size={16} /> us on Github</a
         >
       </li>
@@ -43,7 +43,7 @@
         <li><a href="/blog">Blog</a></li>
         <li><a href="/search">Search</a></li>
         <li>
-          <a href="https://github.com/HTMLToolkit" class="border border-primary"
+          <a href="https://github.com/Rukamari" class="border border-primary"
             ><Star size={16} /> us on Github</a
           >
         </li>
@@ -68,7 +68,7 @@
       <a class="link link-hover mb-1" href="/">Overview</a>
       <a class="link link-hover my-1" href="/about">Projects</a>
       <a class="link link-hover my-1" href="/blog">Blog</a>
-      <a class="link link-hover my-1" href="https://github.com/HTMLToolkit"
+      <a class="link link-hover my-1" href="https://github.com/Rukamari"
         >Github</a
       >
     </nav>

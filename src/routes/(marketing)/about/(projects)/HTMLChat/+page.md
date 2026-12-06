@@ -3,9 +3,9 @@ title: HTMLChat
 slug: HTMLChat
 tagline: A retro browser chat client
 summary: A chat client that runs in the browser and talks to a small edge API instead of a traditional server.
-repo: https://github.com/HTMLToolkit/HTMLChat
-live: https://htmltoolkit.github.io/HTMLChat/
-beta: https://htmltoolkit.github.io/beta/HTMLChat/
+repo: https://github.com/Rukamari/HTMLChat
+live: https://rukamari.github.io/HTMLChat/
+beta: https://rukamari.github.io/beta/HTMLChat/
 tech:
   - JavaScript
   - Cloudflare Workers

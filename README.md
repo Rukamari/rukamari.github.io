@@ -1,22 +1,22 @@
 <p align="center">
-  <a href="https://github.com/HTMLToolkit/htmltoolkit.github.io/actions/workflows/build.yml" target="_blank"><img src="https://github.com/HTMLToolkit/htmltoolkit.github.io/actions/workflows/build.yml/badge.svg?branch=main" alt="Build Status"></a>
-  <a href="https://github.com/HTMLToolkit/htmltoolkit.github.io/actions/workflows/format.yml" target="_blank"><img src="https://github.com/HTMLToolkit/htmltoolkit.github.io/actions/workflows/format.yml/badge.svg?branch=main" alt="Format Check"></a>
-  <a href="https://github.com/HTMLToolkit/htmltoolkit.github.io/actions/workflows/linting.yml" target="_blank"><img src="https://github.com/HTMLToolkit/htmltoolkit.github.io/actions/workflows/linting.yml/badge.svg?branch=main" alt="Linting"></a>
-  <a href="https://github.com/HTMLToolkit/htmltoolkit.github.io/actions/workflows/tests.yml" target="_blank"><img src="https://github.com/HTMLToolkit/htmltoolkit.github.io/actions/workflows/tests.yml/badge.svg?branch=main" alt="Tests"></a>
+  <a href="https://github.com/Rukamari/rukamari.github.io/actions/workflows/build.yml" target="_blank"><img src="https://github.com/Rukamari/rukamari.github.io/actions/workflows/build.yml/badge.svg?branch=main" alt="Build Status"></a>
+  <a href="https://github.com/Rukamari/rukamari.github.io/actions/workflows/format.yml" target="_blank"><img src="https://github.com/Rukamari/rukamari.github.io/actions/workflows/format.yml/badge.svg?branch=main" alt="Format Check"></a>
+  <a href="https://github.com/Rukamari/rukamari.github.io/actions/workflows/linting.yml" target="_blank"><img src="https://github.com/Rukamari/rukamari.github.io/actions/workflows/linting.yml/badge.svg?branch=main" alt="Linting"></a>
+  <a href="https://github.com/Rukamari/rukamari.github.io/actions/workflows/tests.yml" target="_blank"><img src="https://github.com/Rukamari/rukamari.github.io/actions/workflows/tests.yml/badge.svg?branch=main" alt="Tests"></a>
   <a href="./LICENSE" target="_blank"><img src="https://img.shields.io/badge/License-MIT-brightgreen?labelColor=32383f" alt="License"></a>
 </p>
 
 <p align="center">
-  <a href="https://htmltoolkit.github.io"><strong>Organization Site</strong></a> •
-  <a href="https://github.com/HTMLToolkit"><strong>All Projects</strong></a> •
-  <a href="https://github.com/HTMLToolkit/htmltoolkit.github.io/issues"><strong>Issues</strong></a>
+  <a href="https://rukamari.github.io"><strong>Organization Site</strong></a> •
+  <a href="https://github.com/Rukamari"><strong>All Projects</strong></a> •
+  <a href="https://github.com/Rukamari/rukamari.github.io/issues"><strong>Issues</strong></a>
 </p>
 
 <br/>
 
-# HTMLToolkit
+# Rukamari
 
-The organization website and tools directory for **[HTMLToolkit](https://github.com/HTMLToolkit)**, a suite of lightweight, browser-based tools for HTML, CSS, and JavaScript.
+The organization website and tools directory for **[Rukamari](https://github.com/Rukamari)**, a suite of lightweight, browser-based tools for HTML, CSS, and JavaScript.
 
 ## What's here
 
@@ -70,9 +70,9 @@ title: MyTool
 slug: MyTool
 tagline: One-line summary shown under the title
 summary: Longer card blurb used on the homepage and directory.
-repo: https://github.com/HTMLToolkit/MyTool
-live: https://htmltoolkit.github.io/MyTool/
-# beta: https://htmltoolkit.github.io/beta/MyTool/   # optional
+repo: https://github.com/Rukamari/MyTool
+live: https://rukamari.github.io/MyTool/
+# beta: https://rukamari.github.io/beta/MyTool/   # optional
 tech:
   - TypeScript
   - Vite

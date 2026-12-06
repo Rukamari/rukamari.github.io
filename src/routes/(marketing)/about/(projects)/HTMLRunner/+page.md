@@ -3,8 +3,8 @@ title: HTMLRunner
 slug: HTMLRunner
 tagline: Live HTML/CSS/JS editor with a console
 summary: A browser editor for HTML, CSS, and JavaScript with a live preview and a captured console.
-repo: https://github.com/HTMLToolkit/HTMLRunner
-live: https://htmltoolkit.github.io/HTMLRunner/
+repo: https://github.com/Rukamari/HTMLRunner
+live: https://rukamari.github.io/HTMLRunner/
 tech:
   - JavaScript
   - CodeMirror 6

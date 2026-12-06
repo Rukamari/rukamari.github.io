@@ -13,17 +13,17 @@ export function loadStarCounts(): void {
   if (started || typeof sessionStorage === "undefined") return
   started = true
 
-  const cached = sessionStorage.getItem("htmltoolkit:stars")
+  const cached = sessionStorage.getItem("rukamari:stars")
   if (cached) {
     try {
       starCounts.set(JSON.parse(cached))
       return
     } catch {
-      sessionStorage.removeItem("htmltoolkit:stars")
+      sessionStorage.removeItem("rukamari:stars")
     }
   }
 
-  fetch("https://api.github.com/orgs/HTMLToolkit/repos?per_page=100")
+  fetch("https://api.github.com/orgs/Rukamari/repos?per_page=100")
     .then((response) => (response.ok ? response.json() : []))
     .then((repos: Array<{ name: string; stargazers_count: number }>) => {
       const counts: Record<string, number> = {}
@@ -31,7 +31,7 @@ export function loadStarCounts(): void {
         counts[repo.name.toLowerCase()] = repo.stargazers_count
       }
       starCounts.set(counts)
-      sessionStorage.setItem("htmltoolkit:stars", JSON.stringify(counts))
+      sessionStorage.setItem("rukamari:stars", JSON.stringify(counts))
     })
     .catch(() => {})
 }

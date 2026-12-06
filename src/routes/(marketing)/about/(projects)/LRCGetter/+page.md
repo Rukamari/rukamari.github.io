@@ -3,8 +3,8 @@ title: LRCGetter
 slug: LRCGetter
 tagline: Lyrics lookup, built for HTMLPlayer
 summary: A browser port of LRCGET that scans a local music folder and manages lyrics from LRCLib.
-repo: https://github.com/HTMLToolkit/LRCGetter
-live: https://htmltoolkit.github.io/LRCGetter/
+repo: https://github.com/Rukamari/LRCGetter
+live: https://rukamari.github.io/LRCGetter/
 tech:
   - Vue
   - Vite

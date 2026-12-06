@@ -102,7 +102,7 @@
   <!-- Facebook -->
   <meta property="og:title" content={currentPost.title} />
   <meta property="og:description" content={currentPost.description} />
-  <meta property="og:site_name" content="HTMLToolkit" />
+  <meta property="og:site_name" content="Rukamari" />
   <meta property="og:url" content={pageUrl} />
   {#if currentPost.coverImage}
     <meta

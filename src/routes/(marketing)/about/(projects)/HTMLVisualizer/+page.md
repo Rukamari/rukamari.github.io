@@ -3,9 +3,9 @@ title: HTMLVisualizer
 slug: HTMLVisualizer
 tagline: Turn raw HTML into an interactive graph
 summary: Upload an HTML file and explore its elements, styles, and scripts as an interactive graph.
-repo: https://github.com/HTMLToolkit/HTMLVisualizer
-live: https://htmltoolkit.github.io/HTMLVisualizer/
-beta: https://htmltoolkit.github.io/beta/HTMLVisualizer/
+repo: https://github.com/Rukamari/HTMLVisualizer
+live: https://rukamari.github.io/HTMLVisualizer/
+beta: https://rukamari.github.io/beta/HTMLVisualizer/
 tech:
   - HTML
   - JavaScript
