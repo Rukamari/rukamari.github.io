@@ -12,6 +12,8 @@ tech:
 license: MIT
 kind: experiment
 icon: chat
+screenshots:
+  - /images/projects/htmlchat/image.png
 ---
 
 HTMLChat is a browser chat client with a small edge backend instead of a traditional server.

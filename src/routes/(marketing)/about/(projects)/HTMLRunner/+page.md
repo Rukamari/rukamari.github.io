@@ -11,6 +11,8 @@ tech:
 license: MIT
 kind: tool
 icon: code
+screenshots:
+  - /images/projects/htmlrunner/image.png
 ---
 
 HTMLRunner is an editor for HTML, CSS, and JavaScript that runs in the browser and shows the result as you type.

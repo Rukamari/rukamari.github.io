@@ -14,6 +14,9 @@ tech:
 license: MIT
 kind: tool
 icon: package
+featured: true
+screenshots:
+  - /images/projects/kiseki/main.png
 ---
 
 Kiseki tracks parcels in one place and shows live status, delivery windows, and a map of each destination.

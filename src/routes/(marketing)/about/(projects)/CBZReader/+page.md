@@ -12,6 +12,8 @@ tech:
 license: MIT
 kind: tool
 icon: comic
+screenshots:
+  - /images/projects/cbzreader/image.png
 ---
 
 CBZReader reads CBZ and ZIP comic archives in the browser.

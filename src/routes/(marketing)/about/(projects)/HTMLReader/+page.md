@@ -13,6 +13,8 @@ tech:
 license: MIT
 kind: tool
 icon: book
+screenshots:
+  - /images/projects/htmlreader/image.png
 ---
 
 HTMLReader is a single-file ePub reader for the browser.

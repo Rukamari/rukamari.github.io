@@ -12,7 +12,6 @@ const canonicalSegments: Record<string, string> = {
   htmlchat: "HTMLChat",
   cbzreader: "CBZReader",
   prism: "Prism",
-  htmlvisualizer: "HTMLVisualizer",
   lrcgetter: "LRCGetter",
 }
 
