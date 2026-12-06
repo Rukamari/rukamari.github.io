@@ -79,11 +79,7 @@
         <a href="#tools">
           <button class="btn btn-primary px-6">Browse the tools</button>
         </a>
-        <a
-          href="https://github.com/Rukamari"
-          target="_blank"
-          rel="noreferrer"
-        >
+        <a href="https://github.com/Rukamari" target="_blank" rel="noreferrer">
           <button class="btn btn-outline btn-primary px-6">
             View on GitHub
           </button>
