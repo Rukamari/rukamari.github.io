@@ -1,5 +1,5 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://htmltoolkit.github.io/sitemap.xml
+Sitemap: https://rukamari.github.io/sitemap.xml
 
